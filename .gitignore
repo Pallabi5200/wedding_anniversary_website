@@ -1,0 +1,24 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# High-resolution original wedding camera files (12-20 MB each).
+# The website uses the crisp, upright web-optimized copies in images/web/ instead.
+images/Photo_1.JPG
+images/Photo_2.JPG
+images/Photo_3.JPG
+images/Photo_4.JPG
+images/Photo_5.JPG
+images/Photo_6.JPG
+images/Photo_7.JPG
+images/Photo_8.JPG
+images/Photo_9.JPG
+images/Photo_10.JPG
+images/Photo_18.JPG
+images/Photo_19.JPG
+images/Photo_20.JPG

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Question For You — One Year of Forever</title>
+
+  <!-- Romantic Serif (Cormorant Garamond) + Soft Sans-Serif (Nunito) from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Shared Top Navigation -->
+  <header class="site-header">
+    <nav class="nav-wrapper" aria-label="Main Navigation">
+      <a href="index.html" class="brand">
+        Pallabi <span class="brand-heart" aria-hidden="true">&hearts;</span> Vijay
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="memories.html">Memories</a></li>
+        <li><a href="date-invite.html" class="active">A Question For You</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="invite-section">
+      <div class="container">
+        <div class="invite-card reveal" id="invite-card">
+
+          <!-- Floating celebration layer (filled by script.js when he says Yes!) -->
+          <div class="celebration-burst" id="celebration-burst" aria-hidden="true"></div>
+
+          <span class="eyebrow">One Year Down, Forever To Go</span>
+
+          <!-- Cute Reacting Avatar -->
+          <div class="avatar-stage">
+            <div class="avatar-ring">
+              <img
+                id="invite-avatar"
+                src="images/avatar_1.avif"
+                data-ask="images/avatar_1.avif"
+                data-plead="images/avatar_2.avif"
+                data-happy="images/avatar_3.avif"
+                alt="Cute anniversary character asking Vijay out on a date"
+              >
+            </div>
+          </div>
+
+          <!-- Proposal Prompt (hidden once he clicks Yes) -->
+          <div id="proposal-content">
+            <h1 class="invite-title">Will you go on an anniversary date with me tomorrow?</h1>
+            <p class="invite-subtext">
+              Just you, me, good food, and celebrating our first year together at
+              <strong>Nincasa, Pune</strong>.
+            </p>
+
+            <!-- Playful message bubble when he tries clicking No -->
+            <p class="no-feedback" id="no-feedback" aria-live="polite"></p>
+
+            <!-- Playful Yes / No Buttons -->
+            <div class="invite-actions" id="invite-actions">
+              <button type="button" class="btn btn-primary btn-yes" id="btn-yes">
+                Yes, I&rsquo;d love to! &hearts;
+              </button>
+              <button type="button" class="btn btn-secondary btn-no" id="btn-no">
+                No
+              </button>
+            </div>
+          </div>
+
+          <!-- Celebration Details Card (revealed after clicking Yes) -->
+          <div class="celebration-card hidden" id="celebration-card" aria-live="polite">
+            <h1 class="invite-title celebration-title">Yay! It&rsquo;s a Date!</h1>
+            <p class="celebration-intro">
+              Best decision ever, Vijay! Here is our little anniversary plan:
+            </p>
+
+            <div class="floral-divider" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 26 C16 18, 16 12, 16 6" stroke="#B8CBB8" stroke-width="1.6" stroke-linecap="round"/>
+                <ellipse cx="10" cy="18" rx="5" ry="2.6" transform="rotate(-25 10 18)" fill="#B8CBB8"/>
+                <ellipse cx="22" cy="18" rx="5" ry="2.6" transform="rotate(25 22 18)" fill="#B8CBB8"/>
+                <circle cx="16" cy="9" r="3.5" fill="#C98A95"/>
+              </svg>
+            </div>
+
+            <dl class="date-details">
+              <div class="date-detail-row">
+                <dt>Where</dt>
+                <dd>Nincasa, Pune</dd>
+              </div>
+              <div class="date-detail-row">
+                <dt>When</dt>
+                <dd>Tomorrow, December 15, 2026 at 7:30 PM</dd>
+              </div>
+              <div class="date-detail-row">
+                <dt>Dress Code</dt>
+                <dd>Something lovely for our first anniversary</dd>
+              </div>
+              <div class="date-detail-row">
+                <dt>Note</dt>
+                <dd>I can&rsquo;t wait to celebrate year one with you. I love you!</dd>
+              </div>
+            </dl>
+
+            <div class="celebration-footer">
+              <a href="index.html" class="btn btn-secondary">Back to Home</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <p class="footer-names">Pallabi &amp; Vijay</p>
+    <p>Happy 1st Anniversary, my love — 15.12.2025 to forever.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
