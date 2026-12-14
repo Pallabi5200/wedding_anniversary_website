@@ -100,7 +100,7 @@ Pallabi
 ## Page 4: Date Proposal (`date-invite.html`)
 - **Eyebrow Text:** One Year Down, Forever To Go
 - **Heading:** Will you go on an anniversary date with me tomorrow?
-- **Subtext:** Just you, me, good food, and celebrating our first year together at **Nincasa, Pune**.
+- **Subtext:** Just you, me, good food, and celebrating our first year together at **The Lake House, Pune**.
 - **Avatar Images:**
   - Asking state: `images/avatar_1.avif`
   - Playful "No" reaction state: `images/avatar_2.avif`
@@ -110,12 +110,12 @@ Pallabi
   - Secondary Button: `No`
 - **Playful "No" Messages (cycles if he tries clicking No):**
   1. "Are you sure? Think about how adorable we are!"
-  2. "Wait—Nincasa is calling our names..."
+  2. "Wait—The Lake House is calling our names..."
   3. "Nice try, husband! The No button is officially retiring."
 - **Celebration Message (shown after clicking Yes):**
   - **Headline:** Yay! It's a Date!
   - **Details Card:**
-    - **Where:** Lake House, Pune
+    - **Where:** The Lake House, Pune
     - **When:** Tomorrow, December 15, 2026 at 7:45 pm
     - **Dress Code:** Something lovely for our first anniversary
     - **Note:** I can't wait to celebrate year one with you. I love you!

@@ -6,7 +6,7 @@ A romantic, multi-page 1st Wedding Anniversary surprise website created by **Pal
 1. **`index.html`** — Romantic welcome hero with wedding portrait and pastel floral accents.
 2. **`our-story.html`** — Two-milestone timeline (*Our Wedding Day* & *Our First Year Together*) and a heartfelt love letter.
 3. **`memories.html`** — Keepsake photo gallery organized by wedding celebrations (Mehndi, Sangeet, Haldi, Main Wedding, Reception) and Year One memories (Phuket, First Sindoor Khela, Date Nights), complete with a clickable full-screen lightbox.
-4. **`date-invite.html`** — Interactive anniversary date invitation to **Nincasa, Pune**, featuring reacting cute avatars, a playful Yes/No button flow, and a celebration details card.
+4. **`date-invite.html`** — Interactive anniversary date invitation to **The Lake House, Pune**, featuring reacting cute avatars, a playful Yes/No button flow, and a celebration details card.
 
 ## Tech Stack
 - Plain HTML5, CSS3 (`style.css`), and vanilla JavaScript (`script.js`)

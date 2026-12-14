@@ -115,7 +115,7 @@ function initDateProposal() {
 
   const playfulMessages = [
     'Are you sure? Think about how adorable we are!',
-    'Wait—Nincasa is calling our names...',
+    'Wait—The Lake House is calling our names...',
     'Nice try, husband! The No button is officially retiring.'
   ];
 
@@ -168,7 +168,7 @@ function initDateProposal() {
     void avatarImg.offsetWidth;
     avatarImg.classList.add('avatar-pop');
 
-    // Swap proposal prompt for the Nincasa, Pune date details card
+    // Swap proposal prompt for The Lake House, Pune date details card
     proposalContent.classList.add('hidden');
     celebrationCard.classList.remove('hidden');
 

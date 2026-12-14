@@ -4,7 +4,7 @@
 - **Creator:** Pallabi (complete beginner learning to vibecode step by step)
 - **Recipient:** Vijay (Husband)
 - **Occasion:** 1st Wedding Anniversary — December 15, 2026 (Engaged June 2025, Married December 15, 2025)
-- **Finale Surprise:** Interactive date invitation to **Nincasa, Pune** with reacting cute avatars and playful Yes/No buttons.
+- **Finale Surprise:** Interactive date invitation to **The Lake House, Pune** with reacting cute avatars and playful Yes/No buttons.
 
 ## Strict Technical Rules
 - **Tech Stack:** Plain HTML5, CSS3, and vanilla JavaScript ONLY.
@@ -31,7 +31,7 @@
 1. `index.html` — Romantic welcome hero (`images/Photo_5.JPG`)
 2. `our-story.html` — Timeline (Dec 15 2025 Wedding `Photo_6.JPG`, Year 1 `Photo_12.jpg`) + Love Letter
 3. `memories.html` — Wedding & Year-One photo gallery (lightbox added later)
-4. `date-invite.html` — Cute reacting avatars (`images/avatar_1.avif`, `avatar_2.avif`, `avatar_3.avif`) + playful Yes/No proposal for Nincasa, Pune
+4. `date-invite.html` — Cute reacting avatars (`images/avatar_1.avif`, `avatar_2.avif`, `avatar_3.avif`) + playful Yes/No proposal for The Lake House, Pune
 5. `style.css` — Shared design system & page layouts
 6. `script.js` — Shared interactivity (lightbox + Yes/No logic + gentle polish, added after static layouts are approved)
 
@@ -44,6 +44,6 @@
 - [x] **Step 1:** Shared `style.css` design system + static `index.html` *(approved!)*
 - [x] **Step 2:** Static `our-story.html` (Timeline + Love Letter)
 - [x] **Step 3:** Static `memories.html` (Photo Gallery layout with all 20 photos & crisp web copies)
-- [x] **Step 4:** Static `date-invite.html` (Nincasa, Pune Date Proposal layout with reacting avatars)
+- [x] **Step 4:** Static `date-invite.html` (The Lake House, Pune Date Proposal layout with reacting avatars)
 - [x] **Step 5:** Add `script.js` interactivity (Lightbox on Memories + Yes/No & avatar reactions on Date Invite)
 - [x] **Step 6:** Gentle animations, mobile polish & final walkthrough
